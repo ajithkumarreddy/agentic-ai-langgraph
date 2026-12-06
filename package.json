@@ -9,7 +9,8 @@
     "dev:langgraph-edge": "tsx ./src/flows/edge/index.ts",
     "dev:langgraph-conditional-edge": "tsx ./src/flows/conditional-edge/index.ts",
     "dev:langgraph-conditional-edge-loop": "tsx ./src/flows/conditional-edge-loop/index.ts",
-    "dev:langgraph-reducer": "tsx src/flows/reducer/index.ts"
+    "dev:langgraph-reduced-value": "tsx ./src/flows/reduced-value/index.ts",
+    "dev:langgraph-messages-value": "tsx ./src/flows/messages-value/index.ts"
   },
   "repository": {
     "type": "git",
