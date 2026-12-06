@@ -4,7 +4,10 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "dev:langgraph-state": "tsx ./src/flows/state/index.ts"
+    "dev:langgraph-state": "tsx ./src/flows/state/index.ts",
+    "dev:langgraph-node": "tsx ./src/flows/node/index.ts",
+    "dev:langgraph-edge": "tsx ./src/flows/edge/index.ts",
+    "dev:langgraph-conditional-edge": "tsx ./src/flows/conditional-edge/index.ts"
   },
   "repository": {
     "type": "git",
@@ -19,6 +22,7 @@
   },
   "homepage": "https://github.com/ajithkumarreddy/agentic-ai-langgraph#readme",
   "dependencies": {
+    "@langchain/google-genai": "^2.3.8",
     "@langchain/langgraph": "^1.7.7",
     "dotenv": "^18.0.10",
     "langchain": "^1.6.10",
